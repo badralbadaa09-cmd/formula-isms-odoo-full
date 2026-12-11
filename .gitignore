@@ -1,0 +1,24 @@
+# Local secrets and private evidence
+.env
+.env.*
+!.env.example
+**/credentials*.json
+**/*-credentials.json
+**/*-credentials.csv
+/evidence/private/
+/odoo/config/odoo.conf
+
+# Local runtime state and generated caches
+/odoo/logs/
+/management/runtime.lock
+/reports/backup/
+/Formula_Atlas_Redesign_Package/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+~$*
